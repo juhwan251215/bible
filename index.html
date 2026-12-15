@@ -9,9 +9,9 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="성경 1독">
+<meta name="apple-mobile-web-app-title" content="모퉁잇">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<title>2027 영적 성장의 해</title>
+<title>모퉁잇</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
@@ -668,7 +668,7 @@ const Demo = {
   },
   async api(action, p) {
     await new Promise(r => setTimeout(r, 80));
-    if (action === 'config') return { config: { title: '2027 영적 성장의 해', groupName: '행정단', startDate: '2027-01-01', days: 365, plan: 'otnt', requireJoinCode: false } };
+    if (action === 'config') return { config: { title: '모퉁잇', groupName: '행정단', startDate: '2027-01-01', days: 365, plan: 'otnt', requireJoinCode: false } };
     const d = this.db(), find = n => d.members.find(m => m.name === n);
     const auth = () => { const m = find(String(p.name || '').trim()); if (!m || m.pin !== String(p.pin)) throw new Error('AUTH: 다시 로그인해 주세요.'); if (m.status === 'pending') throw new Error('AUTH: 아직 승인 전이에요.'); return m; };
     const sortN = a => a.sort((x, y) => x.date !== y.date ? (x.date < y.date ? 1 : -1) : (x.updatedAt < y.updatedAt ? 1 : -1));
@@ -972,7 +972,7 @@ function viewLogin(msg) {
   return `<div class="card" style="margin-top:40px">
     <div class="grp muted">${esc(CFG.groupName)}</div>
     <div class="passage">${esc(CFG.title)}</div>
-    <p class="muted" style="margin:4px 0 0">성경 1독과 매일 묵상을 함께해요.<br>${fmtDate(parseYmd(CFG.startDate))} 시작 · ${CFG.days}일</p>
+    <p class="muted" style="margin:4px 0 0">2027 영적 성장의 해 · 성경 1독과 매일 묵상<br>${fmtDate(parseYmd(CFG.startDate))} 시작 · ${CFG.days}일</p>
     <label class="f">이름</label><input class="t" id="lname" maxlength="20" placeholder="예: 홍길동" autocomplete="name">
     <label class="f">PIN (숫자 4자리)</label><input class="t" id="lpin" type="password" inputmode="numeric" maxlength="4" placeholder="••••">
     <div id="lnew" class="hide">

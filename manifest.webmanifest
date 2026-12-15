@@ -1,7 +1,7 @@
 {
-  "name": "2027 영적 성장의 해 · 성경 1독",
-  "short_name": "성경 1독",
-  "description": "행정단 성경 1독과 매일 묵상",
+  "name": "모퉁잇 · 행정단 성경 1독",
+  "short_name": "모퉁잇",
+  "description": "2027 영적 성장의 해 · 행정단 성경 1독과 매일 묵상",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
